@@ -7,6 +7,6 @@ addSbtPlugin("org.playframework" %  "sbt-plugin"             % "3.0.12")
 addSbtPlugin("uk.gov.hmrc"       %  "sbt-distributables"     % "2.6.0")
 addSbtPlugin("net.virtual-void"  %  "sbt-dependency-graph"   % "0.10.0-RC1")
 addSbtPlugin("org.scoverage"     %  "sbt-scoverage"          % "2.3.1")
-addSbtPlugin("uk.gov.hmrc"       %  "sbt-auto-build"         % "3.24.0")
+addSbtPlugin("uk.gov.hmrc"       %  "sbt-auto-build"         % "4.0.0")
 addSbtPlugin("com.timushev.sbt"  %  "sbt-updates"            % "0.6.3")
 
